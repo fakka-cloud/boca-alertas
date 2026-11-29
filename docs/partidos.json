@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28 16:24",
+ "actualizado": "2026-11-29 16:45",
  "partidos": [
   {
    "id": "401848163",
@@ -1009,9 +1009,9 @@
    "fecha": "2027-02-17",
    "hora": "17:00",
    "local": "Boca Juniors",
-   "visitante": "TBD Away",
+   "visitante": "Palmeiras",
    "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "escudo_visitante": "",
+   "escudo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
    "de_local": true,
    "estadio": "A confirmar",
    "ciudad": "",
@@ -1025,9 +1025,9 @@
    "id": "401936480",
    "fecha": "2027-02-24",
    "hora": "17:00",
-   "local": "TBD Home",
+   "local": "Palmeiras",
    "visitante": "Boca Juniors",
-   "escudo_local": "",
+   "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
    "escudo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
    "de_local": false,
    "estadio": "A confirmar",
