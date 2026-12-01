@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 16:45",
+ "actualizado": "2026-11-30 21:44",
  "partidos": [
   {
    "id": "401848163",
@@ -982,10 +982,10 @@
    "estadio": "Alberto José Armando (La Bombonera)",
    "ciudad": "Buenos Aires",
    "torneo": "Liga Profesional Clausura",
-   "jugado": false,
-   "estado": "Scheduled",
-   "goles_local": null,
-   "goles_visitante": null
+   "jugado": true,
+   "estado": "Final Score - After Extra Time",
+   "goles_local": 1,
+   "goles_visitante": 0
   },
   {
    "id": "401932277",
@@ -999,6 +999,23 @@
    "estadio": "'Estadio Único Madre de Ciudades",
    "ciudad": "Santiago del Estero",
    "torneo": "Copa Argentina",
+   "jugado": false,
+   "estado": "Scheduled",
+   "goles_local": null,
+   "goles_visitante": null
+  },
+  {
+   "id": "401937487",
+   "fecha": "2026-12-06",
+   "hora": "17:00",
+   "local": "Rosario Central",
+   "visitante": "Boca Juniors",
+   "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+   "escudo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+   "de_local": false,
+   "estadio": "A confirmar",
+   "ciudad": "",
+   "torneo": "Liga Profesional Clausura",
    "jugado": false,
    "estado": "Scheduled",
    "goles_local": null,
