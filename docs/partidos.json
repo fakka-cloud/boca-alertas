@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 06:52",
+ "actualizado": "2026-12-03 11:15",
  "partidos": [
   {
    "id": "401848163",
@@ -999,10 +999,10 @@
    "estadio": "'Estadio Único Madre de Ciudades",
    "ciudad": "Santiago del Estero",
    "torneo": "Copa Argentina",
-   "jugado": false,
-   "estado": "Scheduled",
-   "goles_local": null,
-   "goles_visitante": null
+   "jugado": true,
+   "estado": "Full Time",
+   "goles_local": 3,
+   "goles_visitante": 0
   },
   {
    "id": "401937487",

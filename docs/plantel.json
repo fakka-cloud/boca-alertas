@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 06:52",
+ "actualizado": "2026-12-03 11:15",
  "plantel": [
   {
    "nombre": "Agustín Marchesín",
@@ -707,11 +707,11 @@
   ]
  },
  "ultimo": {
-  "rival": "Gimnasia La Plata",
-  "resultado": "1-0",
+  "rival": "Platense",
+  "resultado": "3-0",
   "gano": true,
   "perdio": false,
-  "fecha": "29/11",
+  "fecha": "02/12",
   "formacion": "4-3-3",
   "titulares": [
    {
@@ -724,7 +724,7 @@
     "nombre": "Facundo Herrera",
     "dorsal": "42",
     "puesto": "CD-L",
-    "salio": true
+    "salio": false
    },
    {
     "nombre": "Lautaro Di Lollo",
@@ -736,7 +736,7 @@
     "nombre": "Lautaro Blanco",
     "dorsal": "3",
     "puesto": "LB",
-    "salio": true
+    "salio": false
    },
    {
     "nombre": "Leandro Lozano",
@@ -751,8 +751,8 @@
     "salio": false
    },
    {
-    "nombre": "Tomás Belmonte",
-    "dorsal": "8",
+    "nombre": "Milton Delgado",
+    "dorsal": "18",
     "puesto": "LM",
     "salio": true
    },
@@ -760,7 +760,7 @@
     "nombre": "Santiago Ascacibar",
     "dorsal": "25",
     "puesto": "RM",
-    "salio": false
+    "salio": true
    },
    {
     "nombre": "Miguel Merentiel",
@@ -769,70 +769,34 @@
     "salio": true
    },
    {
-    "nombre": "Sebastián Villa",
-    "dorsal": "22",
+    "nombre": "Tomás Aranda",
+    "dorsal": "10",
     "puesto": "LF",
     "salio": true
    },
    {
-    "nombre": "Tomás Aranda",
-    "dorsal": "10",
+    "nombre": "Sebastián Villa",
+    "dorsal": "22",
     "puesto": "RF",
     "salio": true
    }
   ],
   "suplentes": [
    {
-    "nombre": "Alan Velasco",
-    "dorsal": "20",
+    "nombre": "Carlos Palacios",
+    "dorsal": "7",
     "puesto": "SUB",
     "entro": false
-   },
-   {
-    "nombre": "Adam Bareiro",
-    "dorsal": "28",
-    "puesto": "SUB",
-    "entro": true
    },
    {
     "nombre": "Rodrigo Battaglia",
     "dorsal": "6",
     "puesto": "SUB",
-    "entro": false
-   },
-   {
-    "nombre": "Carlos Palacios",
-    "dorsal": "7",
-    "puesto": "SUB",
     "entro": true
    },
    {
-    "nombre": "Malcom Braida",
-    "dorsal": "27",
-    "puesto": "SUB",
-    "entro": true
-   },
-   {
-    "nombre": "Leonel Flores",
-    "dorsal": "19",
-    "puesto": "SUB",
-    "entro": true
-   },
-   {
-    "nombre": "Joaquín Ruíz",
-    "dorsal": "53",
-    "puesto": "SUB",
-    "entro": false
-   },
-   {
-    "nombre": "Jorge Figal",
-    "dorsal": "4",
-    "puesto": "SUB",
-    "entro": false
-   },
-   {
-    "nombre": "Marco Pellegrino",
-    "dorsal": "26",
+    "nombre": "Dylan Gorosito",
+    "dorsal": "24",
     "puesto": "SUB",
     "entro": false
    },
@@ -843,16 +807,52 @@
     "entro": false
    },
    {
+    "nombre": "Tomás Belmonte",
+    "dorsal": "8",
+    "puesto": "SUB",
+    "entro": true
+   },
+   {
+    "nombre": "Adam Bareiro",
+    "dorsal": "28",
+    "puesto": "SUB",
+    "entro": true
+   },
+   {
+    "nombre": "Alan Velasco",
+    "dorsal": "20",
+    "puesto": "SUB",
+    "entro": true
+   },
+   {
+    "nombre": "Jorge Figal",
+    "dorsal": "4",
+    "puesto": "SUB",
+    "entro": false
+   },
+   {
+    "nombre": "Leonel Flores",
+    "dorsal": "19",
+    "puesto": "SUB",
+    "entro": true
+   },
+   {
     "nombre": "Ayrton Costa",
     "dorsal": "32",
     "puesto": "SUB",
-    "entro": true
+    "entro": false
    },
    {
     "nombre": "Enner Valencia",
     "dorsal": "13",
     "puesto": "SUB",
-    "entro": true
+    "entro": false
+   },
+   {
+    "nombre": "Malcom Braida",
+    "dorsal": "27",
+    "puesto": "SUB",
+    "entro": false
    }
   ]
  }
