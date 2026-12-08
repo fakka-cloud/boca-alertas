@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 22:01",
+ "actualizado": "2026-12-08 19:52",
  "partidos": [
   {
    "id": "401848163",
@@ -1030,8 +1030,8 @@
    "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
    "escudo_visitante": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
    "de_local": true,
-   "estadio": "A confirmar",
-   "ciudad": "",
+   "estadio": "Alberto José Armando (La Bombonera)",
+   "ciudad": "Buenos Aires",
    "torneo": "Recopa Sudamericana",
    "jugado": false,
    "estado": "Scheduled",
