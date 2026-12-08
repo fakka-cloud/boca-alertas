@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 16:43",
+ "actualizado": "2026-12-07 22:01",
  "plantel": [
   {
    "nombre": "Agustín Marchesín",
@@ -19,7 +19,7 @@
    "puesto": "Arqueros",
    "edad": 31,
    "pais": "Colombia",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -67,7 +67,7 @@
    "puesto": "Defensores",
    "edad": 22,
    "pais": "Argentina",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -103,10 +103,10 @@
    "puesto": "Defensores",
    "edad": 27,
    "pais": "Uruguay",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 1,
-   "amarillas": 1,
+   "amarillas": 2,
    "rojas": 0
   },
   {
@@ -127,7 +127,7 @@
    "puesto": "Defensores",
    "edad": 27,
    "pais": "Argentina",
-   "pj": 1,
+   "pj": 2,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -139,7 +139,7 @@
    "puesto": "Defensores",
    "edad": 20,
    "pais": "Argentina",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -175,10 +175,10 @@
    "puesto": "Defensores",
    "edad": 20,
    "pais": "Argentina",
-   "pj": 7,
+   "pj": 0,
    "goles": 0,
-   "asistencias": 2,
-   "amarillas": 1,
+   "asistencias": 0,
+   "amarillas": 0,
    "rojas": 0
   },
   {
@@ -199,10 +199,10 @@
    "puesto": "Mediocampistas",
    "edad": 32,
    "pais": "Argentina",
-   "pj": 2,
+   "pj": 3,
    "goles": 1,
    "asistencias": 0,
-   "amarillas": 2,
+   "amarillas": 3,
    "rojas": 0
   },
   {
@@ -259,10 +259,10 @@
    "puesto": "Mediocampistas",
    "edad": 21,
    "pais": "Argentina",
-   "pj": 1,
+   "pj": 2,
    "goles": 0,
    "asistencias": 0,
-   "amarillas": 0,
+   "amarillas": 1,
    "rojas": 0
   },
   {
@@ -271,7 +271,7 @@
    "puesto": "Mediocampistas",
    "edad": 24,
    "pais": "Argentina",
-   "pj": 1,
+   "pj": 2,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -283,7 +283,7 @@
    "puesto": "Mediocampistas",
    "edad": 29,
    "pais": "Argentina",
-   "pj": 1,
+   "pj": 2,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -331,7 +331,7 @@
    "puesto": "Mediocampistas",
    "edad": 19,
    "pais": "Argentina",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -391,10 +391,10 @@
    "puesto": "Delanteros",
    "edad": 37,
    "pais": "Ecuador",
-   "pj": 1,
+   "pj": 2,
    "goles": 1,
    "asistencias": 0,
-   "amarillas": 0,
+   "amarillas": 1,
    "rojas": 0
   },
   {
@@ -403,7 +403,7 @@
    "puesto": "Delanteros",
    "edad": 30,
    "pais": "Uruguay",
-   "pj": 2,
+   "pj": 3,
    "goles": 1,
    "asistencias": 0,
    "amarillas": 0,
@@ -415,7 +415,7 @@
    "puesto": "Delanteros",
    "edad": 30,
    "pais": "Colombia",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -427,7 +427,7 @@
    "puesto": "Delanteros",
    "edad": 30,
    "pais": "Paraguay",
-   "pj": 2,
+   "pj": 3,
    "goles": 0,
    "asistencias": 0,
    "amarillas": 0,
@@ -506,11 +506,35 @@
    "rojas": 0
   },
   {
+   "nombre": "Silvio Miguel Ventos",
+   "dorsal": "45",
+   "puesto": "Delanteros",
+   "edad": null,
+   "pais": "",
+   "pj": 0,
+   "goles": 0,
+   "asistencias": 0,
+   "amarillas": 0,
+   "rojas": 0
+  },
+  {
    "nombre": "Joaquín Piñeyro",
    "dorsal": "49",
    "puesto": "Delanteros",
    "edad": 18,
    "pais": "Argentina",
+   "pj": 0,
+   "goles": 0,
+   "asistencias": 0,
+   "amarillas": 0,
+   "rojas": 0
+  },
+  {
+   "nombre": "Juan Augusto Pussetto Schramm",
+   "dorsal": "52",
+   "puesto": "Delanteros",
+   "edad": null,
+   "pais": "",
    "pj": 0,
    "goles": 0,
    "asistencias": 0,
@@ -535,30 +559,6 @@
    "puesto": "Delanteros",
    "edad": 18,
    "pais": "Argentina",
-   "pj": 0,
-   "goles": 0,
-   "asistencias": 0,
-   "amarillas": 0,
-   "rojas": 0
-  },
-  {
-   "nombre": "Juan Augusto Pussetto Schramm",
-   "dorsal": "",
-   "puesto": "Delanteros",
-   "edad": null,
-   "pais": "",
-   "pj": 0,
-   "goles": 0,
-   "asistencias": 0,
-   "amarillas": 0,
-   "rojas": 0
-  },
-  {
-   "nombre": "Silvio Miguel Ventos",
-   "dorsal": "",
-   "puesto": "Delanteros",
-   "edad": null,
-   "pais": "",
    "pj": 0,
    "goles": 0,
    "asistencias": 0,
@@ -707,11 +707,11 @@
   ]
  },
  "ultimo": {
-  "rival": "Platense",
-  "resultado": "3-0",
-  "gano": true,
-  "perdio": false,
-  "fecha": "02/12",
+  "rival": "Rosario Central",
+  "resultado": "0-2",
+  "gano": false,
+  "perdio": true,
+  "fecha": "06/12",
   "formacion": "4-3-3",
   "titulares": [
    {
@@ -733,8 +733,8 @@
     "salio": false
    },
    {
-    "nombre": "Lautaro Blanco",
-    "dorsal": "3",
+    "nombre": "Ayrton Costa",
+    "dorsal": "32",
     "puesto": "LB",
     "salio": false
    },
@@ -751,16 +751,16 @@
     "salio": false
    },
    {
-    "nombre": "Milton Delgado",
-    "dorsal": "18",
+    "nombre": "Santiago Ascacibar",
+    "dorsal": "25",
     "puesto": "LM",
     "salio": true
    },
    {
-    "nombre": "Santiago Ascacibar",
-    "dorsal": "25",
+    "nombre": "Milton Delgado",
+    "dorsal": "18",
     "puesto": "RM",
-    "salio": true
+    "salio": false
    },
    {
     "nombre": "Miguel Merentiel",
@@ -769,54 +769,30 @@
     "salio": true
    },
    {
-    "nombre": "Tomás Aranda",
-    "dorsal": "10",
-    "puesto": "LF",
-    "salio": true
-   },
-   {
     "nombre": "Sebastián Villa",
     "dorsal": "22",
+    "puesto": "LF",
+    "salio": false
+   },
+   {
+    "nombre": "Tomás Aranda",
+    "dorsal": "10",
     "puesto": "RF",
     "salio": true
    }
   ],
   "suplentes": [
    {
-    "nombre": "Carlos Palacios",
-    "dorsal": "7",
+    "nombre": "Jorge Figal",
+    "dorsal": "4",
     "puesto": "SUB",
     "entro": false
    },
    {
-    "nombre": "Rodrigo Battaglia",
-    "dorsal": "6",
-    "puesto": "SUB",
-    "entro": true
-   },
-   {
-    "nombre": "Dylan Gorosito",
-    "dorsal": "24",
+    "nombre": "Marco Pellegrino",
+    "dorsal": "26",
     "puesto": "SUB",
     "entro": false
-   },
-   {
-    "nombre": "Leandro Brey",
-    "dorsal": "12",
-    "puesto": "SUB",
-    "entro": false
-   },
-   {
-    "nombre": "Tomás Belmonte",
-    "dorsal": "8",
-    "puesto": "SUB",
-    "entro": true
-   },
-   {
-    "nombre": "Adam Bareiro",
-    "dorsal": "28",
-    "puesto": "SUB",
-    "entro": true
    },
    {
     "nombre": "Alan Velasco",
@@ -825,20 +801,32 @@
     "entro": true
    },
    {
-    "nombre": "Jorge Figal",
-    "dorsal": "4",
+    "nombre": "Rodrigo Battaglia",
+    "dorsal": "6",
     "puesto": "SUB",
     "entro": false
+   },
+   {
+    "nombre": "Dylan Gorosito",
+    "dorsal": "24",
+    "puesto": "SUB",
+    "entro": false
+   },
+   {
+    "nombre": "Adam Bareiro",
+    "dorsal": "28",
+    "puesto": "SUB",
+    "entro": true
    },
    {
     "nombre": "Leonel Flores",
     "dorsal": "19",
     "puesto": "SUB",
-    "entro": true
+    "entro": false
    },
    {
-    "nombre": "Ayrton Costa",
-    "dorsal": "32",
+    "nombre": "Malcom Braida",
+    "dorsal": "27",
     "puesto": "SUB",
     "entro": false
    },
@@ -846,11 +834,23 @@
     "nombre": "Enner Valencia",
     "dorsal": "13",
     "puesto": "SUB",
+    "entro": true
+   },
+   {
+    "nombre": "Leandro Brey",
+    "dorsal": "12",
+    "puesto": "SUB",
     "entro": false
    },
    {
-    "nombre": "Malcom Braida",
-    "dorsal": "27",
+    "nombre": "Carlos Palacios",
+    "dorsal": "7",
+    "puesto": "SUB",
+    "entro": false
+   },
+   {
+    "nombre": "Tomás Belmonte",
+    "dorsal": "8",
     "puesto": "SUB",
     "entro": false
    }

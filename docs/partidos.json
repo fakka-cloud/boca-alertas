@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 16:43",
+ "actualizado": "2026-12-07 22:01",
  "partidos": [
   {
    "id": "401848163",
@@ -1016,10 +1016,10 @@
    "estadio": "Gigante de Arroyito",
    "ciudad": "Rosario",
    "torneo": "Liga Profesional Clausura",
-   "jugado": false,
-   "estado": "Scheduled",
-   "goles_local": null,
-   "goles_visitante": null
+   "jugado": true,
+   "estado": "Full Time",
+   "goles_local": 2,
+   "goles_visitante": 0
   },
   {
    "id": "401936498",
