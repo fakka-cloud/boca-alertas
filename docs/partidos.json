@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 14:39",
+ "actualizado": "2026-12-28 18:51",
  "partidos": [
   {
    "id": "401848163",
@@ -1108,8 +1108,8 @@
   },
   {
    "id": "401936498",
-   "fecha": "2027-02-17",
-   "hora": "17:00",
+   "fecha": "2027-02-18",
+   "hora": "21:30",
    "local": "Boca Juniors",
    "visitante": "Palmeiras",
    "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
@@ -1142,8 +1142,8 @@
   },
   {
    "id": "401936480",
-   "fecha": "2027-02-24",
-   "hora": "17:00",
+   "fecha": "2027-02-25",
+   "hora": "21:30",
    "local": "Palmeiras",
    "visitante": "Boca Juniors",
    "escudo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
